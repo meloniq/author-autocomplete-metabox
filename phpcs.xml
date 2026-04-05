@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<ruleset name="Author AutoComplete Metabox">
+	<description>Author AutoComplete Metabox rules for PHP_CodeSniffer</description>
+
+	<rule ref="WordPress">
+	</rule>
+</ruleset>
